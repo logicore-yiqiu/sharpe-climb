@@ -1,15 +1,15 @@
-# Raise risk aversion in the final steps
+# Raise risk aversion across the final steps
 
-Raise `AVERSION` 190->256.5 and `RISK` 148->199.8 in `strategy/joint-step.js`
-(with `AWAY` 0.000227->0.000085, `LEAN` 0.75->0.8), halve `TRACKING`
-102->51 in `strategy/reconcile.js`, and halve `RANGE` 0.4->0.2 and `LONG`
-168->84 in `strategy/currents.js`. The head book carries more variance than
-the drift readings justify; pricing that variance higher in the last steps
-shrinks the book toward the readings' agreement instead of stopping short.
+Raise aversion in the joint step (AVERSION 190->218.5, RISK 148->170.2) and
+the tide step (AVERSION 110->180), lean less far from the reference book
+(LEAN 0.75->0.56, AWAY 0.000227->0.000125), and rebalance the reconciliation
+(TRACKING 102->51, IMPACT 95->60, RATE 0.00157->0.0011304, arithmetic
+forecast weight 0.33->0.5). Currents read faster (RANGE 0.4->0.2,
+LONG 168->84, TEMPER 0.5->1) and execution prices fees higher
+(FEE_MULT 1.25->2.5).
 
 Rebuilt on head 7f07327. In-sample backtest over the 32 published samples
-against that head: Sharpe delta +0.675 (SE 0.129), mean move 0.0892 of the
-0.10 limit, double-cost delta +0.358, turnover 0.957x head, mean gross
-0.681, invested 100% of hours, peek ic_hour -0.008. Both halves of the
-samples are positive (+0.77 / +0.53), as are all four quarters
-(+0.46 / +1.02 / +0.57 / +0.49).
+against that head: Sharpe delta +0.827 (SE 0.108), mean move 0.0897 of the
+0.10 limit, double-cost delta +0.318, turnover 1.008x head, mean gross
+0.701, peek ic_hour 0.006. Both halves positive (+0.97 / +0.66), all four
+quarters positive (+0.81 / +1.08 / +0.82 / +0.50).
