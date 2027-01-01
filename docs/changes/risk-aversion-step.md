@@ -9,7 +9,7 @@ LONG 168->84, TEMPER 0.5->1) and execution prices fees higher
 (FEE_MULT 1.25->2.5).
 
 Rebuilt on head 7f07327. In-sample backtest over the 32 published samples
-against that head: Sharpe delta +0.827 (SE 0.108), mean move 0.0897 of the
-0.10 limit, double-cost delta +0.318, turnover 1.008x head, mean gross
-0.701, peek ic_hour 0.006. Both halves positive (+0.97 / +0.66), all four
-quarters positive (+0.81 / +1.08 / +0.82 / +0.50).
+against that head: Sharpe delta +0.829 (SE 0.107), mean move 0.0898 of the
+0.10 limit, double-cost delta +0.321, turnover 1.008x head, mean gross
+0.701, peek ic_hour 0.006. Both halves positive (+0.98 / +0.66), all four
+quarters positive (+0.81 / +1.09 / +0.81 / +0.49).
