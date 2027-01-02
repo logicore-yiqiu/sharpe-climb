@@ -17,7 +17,7 @@ const DEPARTURE = 30;
 const SHARED = 0.3155;
 const HOLD = 15.4;
 const AWAY = 0.000125;
-const PACE = 0.0955;
+const PACE = 0.11;
 const PACE_HOURS = 200;
 const LEAN = 0.56;
 

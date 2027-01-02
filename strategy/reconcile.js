@@ -16,7 +16,7 @@ const IMPACT = 60;
 const HEDGE = 0.036;
 const RATE = 0.0011304;
 const HISTORY = 60;
-const AIM = 0.091;
+const AIM = 0.095;
 // Guard rail for a single path. The rule limits the mean over all
 // paths to 0.10. The controller aims for 0.091 across differing paths.
 const PER_HOUR = 0.14;
